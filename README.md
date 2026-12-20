@@ -13,6 +13,21 @@ ScamSentry is a Python-based prototype designed to analyze SMS messages, identif
 - **Safety Recommendations:** Provides recommendations based on the assessed risk level.
 - **Interactive Interface:** Uses Streamlit to provide a simple interface for analyzing SMS messages.
 
+## 🖥️ Application Screenshots
+
+### Homepage
+![ScamSentry Homepage](screenshots/homepage.png)
+
+### Legitimate Message Analysis
+![Legitimate Message Result](screenshots/legitimate-result.png)
+
+### High-Risk Message Detection
+![High-Risk Result](screenshots/high-risk-result.png)
+
+### Detailed Suspicious Indicators
+![High-Risk Analysis Details](screenshots/high-risk-details.png)
+
+
 ## Tech Stack
 
 - **Language:** Python
@@ -70,7 +85,7 @@ python -m venv .venv
 
 Install the required Python packages used by the application.
 
-pip install streamlit
+python -m pip install -r requirements.txt
 
 
 Additional dependencies, if required by the project, should be installed before running the application.
